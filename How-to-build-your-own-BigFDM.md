@@ -10,7 +10,7 @@ It is therefore recommended to build BigFDM in workshop space of at least 20sqm.
 
 ## Step 1: lower frame assembly
 
-**Tool required:**
+**Tools required:**
 * DIN 875
 * hex keys
 * clamps
@@ -20,8 +20,22 @@ It is therefore recommended to build BigFDM in workshop space of at least 20sqm.
 * 2 x Aluminum Profile 6060 1200mm
 * 8 x 60x60 brackets
 
+It is recommended to assembly the profiles onto a flat surface. First assembly only two profiles, using the DIN 875 and the clamps to make sure they are 90 degree. After this repeat the process with the other two profiles. Finally assemble all together.
+
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step1_1.png)
 
+## Step 2: upper frame assembly
 
+**Tools required:**
+* DIN 875
+* hex keys
+* clamps
 
+**Machine parts required:**
+* 2 x Aluminum Profile 6060 1080mm
+* 2 x Aluminum Profile 6060 1200mm
+* 8 x 60x60 brackets
 
+This step is exactly the same as the previous one, producing another square frame.
+
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step1_1.png)
