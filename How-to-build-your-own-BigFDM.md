@@ -56,6 +56,24 @@ This step objective is to assembly the complete main frame.
 
 ## Step 4: X axis assembly
 
+**Tools required:**
+
+* hex keys
+* spanner keys
+
+**Machine parts required:**
+* 2 Hiwin linear guides 970mm
+* 4 x GT2 40T Pulleys 12mm bore
+* X axis motor holder
+* 2 x X axis shaft holder
+* 2 x X axis brackets
+* 2 x 12mm shaft 468mm
+* 12 x 637/8 ball bearings
+* 4 x 61801 ball bearings
+* 2 x 61901 ball bearings
+* 2 endstops
+* 3 x endstops holders X axis
+
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step4_1.png)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step4_2.png)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step4_3.png)
