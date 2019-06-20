@@ -52,4 +52,4 @@ This step is exactly the same as the previous one, producing another square fram
 
 This step objective is to assembly the complete main frame. 
 
-![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step3_1.png)
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step_3_1.png)
