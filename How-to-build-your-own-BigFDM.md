@@ -53,3 +53,11 @@ This step is exactly the same as the previous one, producing another square fram
 This step objective is to assembly the complete main frame. 
 
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step_3_1.png)
+
+## Step 4: X axis assembly
+
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step4_1.png)
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step4_2.png)
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step4_3.png)
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step4_4.png)
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step4_5.png)
