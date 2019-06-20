@@ -40,7 +40,7 @@ This step is exactly the same as the previous one, producing another square fram
 
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step1_1.png)
 
-## Step 2: main frame assembly
+## Step 3: main frame assembly
 
 **Tools required:**
 
