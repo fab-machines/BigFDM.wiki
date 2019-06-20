@@ -39,3 +39,17 @@ It is recommended to assembly the profiles onto a flat surface. First assembly o
 This step is exactly the same as the previous one, producing another square frame.
 
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step1_1.png)
+
+## Step 2: main frame assembly
+
+**Tools required:**
+
+* hex keys
+
+**Machine parts required:**
+* 4 x Aluminum Profile 6060 1200mm
+* 32 x 60x60 brackets
+
+This step objective is to assembly the complete main frame. 
+
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step3_1.png)
