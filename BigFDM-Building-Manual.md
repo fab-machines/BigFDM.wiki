@@ -20,6 +20,7 @@ It is therefore recommended to build BigFDM in workshop space of at least 20sqm.
 * 2 x Aluminum Profile 6060 1200mm
 * 8 x 60x60 brackets
 
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step1_1.png)
 
 
 
