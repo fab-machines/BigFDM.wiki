@@ -35,6 +35,7 @@ It is important to assembly the profiles onto a flat surface. First assembly onl
 
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step1_1.png)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step1_2.png)
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/corner_assembly.jpg)
 
 ## Step 2: upper frame assembly
 
@@ -62,6 +63,7 @@ Before assembling the frame, attach the two linear guides. It is recommended to 
 After attaching the linear guides, first assemble the two corners with the 30x30 brackets, and then the other two with the X axis brackets. This because the X brackets are quite flexible and their precision depends on the milling quality, therefore the metallic one will guide them to be square. The end result will be producing another square frame.
 
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step2_0.png)
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/linear_guide_installation.jpg)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step2_1.png)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step2_2.png)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step2_3.png)
@@ -231,6 +233,9 @@ To be adjustable and to do not cause heat dissipation, the bed is divided in two
 
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step8_1.png)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step8_2.png)
+
+![](https://github.com/fab-machines/BigFDM/raw/master/media/z_corner.jpg)
+
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step8_3.png)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step8_4.png)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step8_5.png)
@@ -257,6 +262,7 @@ To be adjustable and to do not cause heat dissipation, the bed is divided in two
 
 The assembly of the housing takes care of covering the all machine with a mix of aluminum composites and acrylic. It will still be possible to make a mechanical intervention in almost any part of the machine with it installed. The first to be installed have to be the aluminum composites corners, take care the front/back corners are 4mm wider from the side ones, and also some of them have predisposed holes for the main switch, tablet, emergency button, power sockets. Some corners requires to have threaded the inner holes of the 60x60 profiles with M6 tapping tools. After all the corners have been installed, is then possible to install the acrylic windows. Recommended to be in two, one person inside the machine under the bed holding the nuts, the other outside screwing the bolts.
 
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/housing_installation.jpg)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step9_1.png)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step9_2.png)
 ![](https://github.com/fab-machines/BigFDM/raw/master/media/building_manual/Step9_21.png)
