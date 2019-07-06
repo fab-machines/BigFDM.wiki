@@ -1,12 +1,20 @@
 # Big FDM Building Manual
 
-This page will guide you trough the building of a BigFDM machine. Each steps 
+This page will guide you trough the building of a BigFDM machine.
+
+![](https://github.com/fab-machines/BigFDM/raw/master/media/building2.jpg)
 
 ## Before starting
 
 BigFDM is a big machine, and therefore requires a large space were you can comfortably build it. This especially when you need to move around it, or to install big parts.
 Furthermore the build requires the use of common tools, including some power tools and bench tools.
 It is therefore recommended to build BigFDM in workshop space of at least 20sqm. Every step consists of the procurement of the required tools and the machine parts, and of some assembly. Steps are in a logic/convenient order to efficiently build the machine.
+
+Here a video of a successfull BigFDM build, during a week-long workshop at [Fab Lab ENIT](https://www.facebook.com/FabLabENIT/), Tunisia:
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=wLneWQhjYCM
+" target="_blank"><img src="http://img.youtube.com/vi/wLneWQhjYCM/0.jpg" 
+alt="http://img.youtube.com/vi/wLneWQhjYCM/0.jpg" width="800" height="600" border="0" /></a>
 
 ## Step 1: lower frame assembly
 
